@@ -143,14 +143,13 @@ footer a:hover {
   aspect-ratio: 1;
 }
 
-.art-mark {
-  max-width: 7ch;
-  font-family: var(--display);
-  font-size: clamp(1.65rem, 3.5vw, 3.1rem);
-  font-weight: 500;
-  line-height: 0.88;
-  letter-spacing: -0.075em;
-  text-align: center;
+.art img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .copy {

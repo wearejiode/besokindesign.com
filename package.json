@@ -1,0 +1,7 @@
+{
+  "name": "be-so-kind-design",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler deploy"
+  }
+}
